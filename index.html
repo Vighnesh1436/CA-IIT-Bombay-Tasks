@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Endoskel — Upgrade the body you already live in</title>
+<meta name="description" content="Endoskel builds clinical-grade cybernetic implants: optics, neural links, actuators and power cores, fitted and calibrated to you.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0"/>
+    </filter>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Endoskel home">
+    <svg viewBox="0 0 40 40" width="30" height="30" aria-hidden="true">
+      <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M12 12h16M12 20h11M12 28h16M12 12v16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/>
+      <circle cx="29" cy="20" r="2.6" fill="var(--amber)"/>
+    </svg>
+    <span>Endoskel</span>
+  </a>
+  <nav class="links" id="links" aria-label="Primary">
+    <a href="#modules">Systems</a>
+    <a href="#compare">Compare</a>
+    <a href="#fitting">Fitting</a>
+    <a href="#programs">Programs</a>
+    <a class="btn btn-small" href="#book">Book a fitting</a>
+  </nav>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="links" aria-label="Open menu"><i></i><i></i></button>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <h1>Upgrade the body you already live in.</h1>
+    <p class="lede">Endoskel designs clinical-grade implants for sight, movement and strength. Every unit is scanned, machined and calibrated to one person: you.</p>
+    <div class="cta-row">
+      <a class="btn" href="#book">Book a fitting</a>
+      <a class="btn btn-ghost" href="#modules">See the systems</a>
+    </div>
+    <dl class="telemetry" aria-label="Live unit readout">
+      <div><dt>Latency</dt><dd><span id="t-lat">3.2</span> ms</dd></div>
+      <div><dt>Core charge</dt><dd><span id="t-bat">94.0</span>%</dd></div>
+      <div><dt>Iris aperture</dt><dd><span id="t-ap">f/1.4</span></dd></div>
+      <div><dt>Link</dt><dd><span class="pulse"></span>Synced</dd></div>
+    </dl>
+  </div>
+
+  <div class="hero-eye" id="heroEye" aria-label="Interactive cybernetic eye that follows your cursor" role="img">
+    <div class="eye-ring">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="eye-well">
+        <svg id="eyeSvg" viewBox="-300 -300 600 600"></svg>
+      </div>
+      <i class="seam seam-a"></i><i class="seam seam-b"></i>
+    </div>
+    <p class="eye-note">Series 4 optic. Move your cursor, it's watching.</p>
+  </div>
+</section>
+
+<!-- MODULES -->
+<section class="section light" id="modules">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Four systems. One body.</h2>
+      <p>Each module works alone or as part of a full build. They share a single power core and a single neural link, so nothing has to be re-learned.</p>
+    </div>
+
+    <div class="modules">
+      <div class="tabs" role="tablist" aria-label="Systems">
+        <button role="tab" aria-selected="true" aria-controls="p-optics" id="t-optics">Optics</button>
+        <button role="tab" aria-selected="false" aria-controls="p-neural" id="t-neural" tabindex="-1">Neural link</button>
+        <button role="tab" aria-selected="false" aria-controls="p-actuator" id="t-actuator" tabindex="-1">Actuators</button>
+        <button role="tab" aria-selected="false" aria-controls="p-core" id="t-core" tabindex="-1">Power core</button>
+      </div>
+
+      <article class="panel" id="p-optics" role="tabpanel" aria-labelledby="t-optics">
+        <div class="panel-text">
+          <h3>Optics S4</h3>
+          <p>A sealed lens stack with a mechanical iris. It sees in near-darkness, zooms to 12× without losing focus, and overlays navigation or readings right where you're looking.</p>
+          <ul class="specs">
+            <li><b>0.01 lux</b><span>Low-light floor</span></li>
+            <li><b>12×</b><span>Optical zoom</span></li>
+            <li><b>120 Hz</b><span>Refresh rate</span></li>
+            <li><b>IP68</b><span>Water and dust</span></li>
+          </ul>
+        </div>
+        <figure class="panel-art"><svg id="art-optics" viewBox="0 0 520 360" role="img" aria-label="Cross-section of the lens stack"></svg></figure>
+      </article>
+
+      <article class="panel" id="p-neural" role="tabpanel" aria-labelledby="t-neural" hidden>
+        <div class="panel-text">
+          <h3>Neural link N2</h3>
+          <p>A flexible lattice of 1,024 contacts reads motor intent and returns touch. Signals are filtered on-device, so what you think is what moves, in under four milliseconds.</p>
+          <ul class="specs">
+            <li><b>1,024</b><span>Contact points</span></li>
+            <li><b>&lt; 4 ms</b><span>Intent to motion</span></li>
+            <li><b>AES-256</b><span>On-device encryption</span></li>
+            <li><b>8 yr</b><span>Rated lifespan</span></li>
+          </ul>
+        </div>
+        <figure class="panel-art"><canvas id="art-neural" width="1040" height="720" role="img" aria-label="Live neural signal trace"></canvas></figure>
+      </article>
+
+      <article class="panel" id="p-actuator" role="tabpanel" aria-labelledby="t-actuator" hidden>
+        <div class="panel-text">
+          <h3>Actuators A7</h3>
+          <p>Carbon-fibre limbs driven by compact linear actuators. They lift 180 kg, and still close gently enough to hold an egg. Force is tuned to each grip, automatically.</p>
+          <ul class="specs">
+            <li><b>180 kg</b><span>Peak lift</span></li>
+            <li><b>0.2 N</b><span>Finest grip step</span></li>
+            <li><b>1.1 kg</b><span>Forearm weight</span></li>
+            <li><b>40 dB</b><span>Operating noise</span></li>
+          </ul>
+        </div>
+        <figure class="panel-art"><svg id="art-actuator" viewBox="0 0 520 360" role="img" aria-label="Animated linear actuator"></svg></figure>
+      </article>
+
+      <article class="panel" id="p-core" role="tabpanel" aria-labelledby="t-core" hidden>
+        <div class="panel-text">
+          <h3>Power core C3</h3>
+          <p>A solid-state cell pack sits in the torso and feeds every module. It charges wirelessly while you sleep and keeps you running for three days on a normal schedule.</p>
+          <ul class="specs">
+            <li><b>72 h</b><span>Typical runtime</span></li>
+            <li><b>45 min</b><span>Charge to 80%</span></li>
+            <li><b>5,000</b><span>Charge cycles</span></li>
+            <li><b>Passive</b><span>Thermal control</span></li>
+          </ul>
+        </div>
+        <figure class="panel-art"><svg id="art-core" viewBox="0 0 520 360" role="img" aria-label="Power cell array with charge level"></svg></figure>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section class="section dark" id="compare">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Same eye. Different limits.</h2>
+      <p>Drag the divider to compare a typical human eye with an Optics S4 unit in the same dim room.</p>
+    </div>
+
+    <div class="compare" id="compare-box">
+      <div class="cmp cmp-human" aria-hidden="true">
+        <svg id="eyeHuman" viewBox="-300 -300 600 600"></svg>
+        <div class="cmp-tag left"><b>Human</b><span>Sees clearly down to about 1 lux</span></div>
+      </div>
+      <div class="cmp cmp-cyber" id="cmpCyber" aria-hidden="true">
+        <svg id="eyeCyber" viewBox="-300 -300 600 600"></svg>
+        <div class="cmp-tag right"><b>Optics S4</b><span>Sees clearly down to 0.01 lux</span></div>
+      </div>
+      <input class="cmp-range" id="cmpRange" type="range" min="0" max="100" value="50" aria-label="Compare human eye and Optics S4">
+      <div class="cmp-handle" id="cmpHandle" aria-hidden="true"><span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FITTING (real sequence) -->
+<section class="section light" id="fitting">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>From first scan to first step in 11 weeks.</h2>
+      <p>You are never rushed. A named surgeon and a named engineer stay with you from the first appointment to the last check-up.</p>
+    </div>
+    <ol class="steps">
+      <li>
+        <span class="step-n">1</span>
+        <h3>Scan</h3>
+        <p>A two-hour imaging session maps bone, nerve and muscle in millimetre detail.</p>
+        <em>Week 1</em>
+      </li>
+      <li>
+        <span class="step-n">2</span>
+        <h3>Machine</h3>
+        <p>Your unit is milled from titanium and carbon fibre in our clinic workshop, to your scan.</p>
+        <em>Weeks 2–6</em>
+      </li>
+      <li>
+        <span class="step-n">3</span>
+        <h3>Implant</h3>
+        <p>Day surgery with a specialist team. Most people go home within 48 hours.</p>
+        <em>Week 7</em>
+      </li>
+      <li>
+        <span class="step-n">4</span>
+        <h3>Calibrate</h3>
+        <p>Four weekly sessions teach the link your signals, then tune strength, speed and comfort.</p>
+        <em>Weeks 8–11</em>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="section paper" id="programs">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Choose where to start.</h2>
+      <p>Every program includes surgery, calibration and a ten-year service plan. Upgrade at any time, your link and core carry over.</p>
+    </div>
+    <div class="programs">
+      <article class="prog">
+        <h3>Optic</h3>
+        <p class="price">$38,000</p>
+        <p class="note">One or both eyes</p>
+        <ul>
+          <li>Optics S4 unit</li>
+          <li>Neural link N2 (ocular)</li>
+          <li>Power core C3 mini</li>
+          <li>Annual calibration</li>
+        </ul>
+        <a class="btn btn-ghost" href="#book">Start with Optic</a>
+      </article>
+      <article class="prog featured">
+        <h3>Limb</h3>
+        <p class="price">$96,000</p>
+        <p class="note">Arm or leg, left or right</p>
+        <ul>
+          <li>Actuators A7 limb</li>
+          <li>Neural link N2 (motor)</li>
+          <li>Power core C3</li>
+          <li>Haptic fingertips</li>
+          <li>Quarterly calibration</li>
+        </ul>
+        <a class="btn" href="#book">Start with Limb</a>
+      </article>
+      <article class="prog">
+        <h3>Complete</h3>
+        <p class="price">$240,000</p>
+        <p class="note">Every system, one build</p>
+        <ul>
+          <li>Optics, link, actuators and core</li>
+          <li>Dedicated surgeon and engineer</li>
+          <li>Lifetime hardware replacement</li>
+          <li>On-call support, any hour</li>
+        </ul>
+        <a class="btn btn-ghost" href="#book">Start with Complete</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="section dark quote">
+  <div class="wrap narrow">
+    <blockquote>
+      <p>I climbed for twenty years before the accident. Eight months after my fitting I was on the rock again, and the grip learns faster than I do.</p>
+      <footer>Marit Solheim, mountain guide, Complete program</footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="section light book" id="book">
+  <div class="wrap book-grid">
+    <div>
+      <h2>Book a fitting.</h2>
+      <p class="lede-dark">Tell us a little about what you want to change. A coordinator will reply within one working day to arrange a free, no-obligation consultation.</p>
+      <p class="small">Consultations take 45 minutes, in person at our Rotterdam, Austin or Kyoto clinics or by video.</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>Full name
+        <input name="name" type="text" autocomplete="name" required>
+      </label>
+      <label>Email address
+        <input name="email" type="email" autocomplete="email" required>
+      </label>
+      <label>Program you're interested in
+        <select name="program">
+          <option>Optic</option>
+          <option>Limb</option>
+          <option>Complete</option>
+          <option>Not sure yet</option>
+        </select>
+      </label>
+      <button class="btn" type="submit">Request consultation</button>
+      <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand" href="#top"><svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 12h16M12 20h11M12 28h16M12 12v16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/><circle cx="29" cy="20" r="2.6" fill="var(--amber)"/></svg><span>Endoskel</span></a>
+      <p class="small">Clinical cybernetics. Regulated as a Class III medical device in the EU, US and Japan.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#modules">Systems</a>
+      <a href="#fitting">Fitting</a>
+      <a href="#programs">Programs</a>
+      <a href="#book">Contact</a>
+    </nav>
+    <p class="small">&copy; 2026 Endoskel Medical. Concept design for demonstration. Not a real product.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
